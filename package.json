@@ -1,6 +1,6 @@
 {
   "name": "karma-jasmine-html-reporter",
-  "version": "2.1.0",
+  "version": "2.1.0-lineaje-01",
   "description": "A Karma plugin. Dynamically displays tests results at debug.html page",
   "main": "./src/index.js",
   "keywords": [
@@ -12,7 +12,8 @@
     "test": "karma start test/karma.conf.js"
   },
   "repository": {
-    "url": "https://github.com/dfederm/karma-jasmine-html-reporter"
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/karma-jasmine-html-reporter"
   },
   "author": "David Federman <david.federman@outlook.com> (https://github.com/dfederm)",
   "peerDependencies": {
@@ -21,5 +22,11 @@
     "karma-jasmine": "^5.0.0"
   },
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "readmeFilename": "README.md"
 }
